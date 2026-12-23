@@ -25,15 +25,15 @@ adventure = "5.2.0"
 hikari = "7.1.0"                # current major; wants a recent JDK (we are on 25)
 mysql-connector-j = "26.10.0"   # Connector/J moved to calendar versioning
 mariadb-client = "4.0.0"        # current stable major; Java 17+ runtime
-mongodb = "5.14.0"              # sync driver is the one we want
+mongodb = "5.17.0"              # sync driver is the one we want
 
 # --- Messaging ------------------------------------------------------------------
-amqp-client = "5.38.0"
+amqp-client = "5.39.0"
 
 # --- Serialization --------------------------------------------------------------
 # Jackson 3 (tools.jackson group); jackson-annotations stays on the 2.x line,
 # managed by the same BOM. JSON is the snapshot format (see decisions), no CBOR.
-jackson = "3.3.0"
+jackson = "3.3.1"
 
 # --- Config & commands ----------------------------------------------------------
 configurate = "4.2.0"           # YAML configs, bundled into the jars with relocation
@@ -58,7 +58,7 @@ testcontainers = "2.0.5"
 
 # --- Build plugins -----------------------------------------------------------------
 shadow = "9.6.1"
-run-task = "3.1.0"
+run-task = "3.2.0"
 
 [libraries]
 # --- Platform APIs ---------------------------------------------------------------
